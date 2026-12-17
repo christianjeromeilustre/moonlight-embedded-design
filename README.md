@@ -26,3 +26,4 @@ Bugs can be reported to the [issue tracker](https://github.com/moonlight-stream/
 2. Write code
 3. Send Pull Requests
 4. Merge branch
+5. Complete
